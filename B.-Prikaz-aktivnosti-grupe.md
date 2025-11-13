@@ -5,7 +5,7 @@
 * Datum: 1.9.2025.
 * Prisustvovali: Marko Dodig, Matej Ruklić, Roko Šimpraga
 * Tema sastanka:
-> Prezentirana ideja o stvaranju stranice za kompaniju Limbox
+> Prezentirana ideja o stvaranju web aplikacije za kompaniju Limbox
 
 
 2. sastanak

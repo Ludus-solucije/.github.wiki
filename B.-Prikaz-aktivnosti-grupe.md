@@ -22,6 +22,8 @@
 * Tema sastanka:
 > Određene su uloge na projektu te su oformirani timovi
 > > FRONTEND: Matej Ruklić(lead), Leon Mesić, Fran Suknaić
+
 > > BACKEND: Marko Dodig(lead), Petar Vujica
+
 > > DESIGN I DOKUMENTACIJA: Roko Šimpraga
 

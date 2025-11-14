@@ -95,8 +95,8 @@
 | Dijagram stanja                      |               |              |            |             |              |               |
 | Dijagram aktivnosti                  |               |              |            |             |              |               |
 | Dijagram komponenti                  |               |              |            |             |              |               |
-| Korištene tehnologije i alati        |               |              |            |        2     |              |               |
-| Ispitivanje programskog rješenja     |               |              |            |        5     |              |               |
+| Korištene tehnologije i alati        |               |        2      |            |        2     |              |               |
+| Ispitivanje programskog rješenja     |               |        2      |            |        5     |              |               |
 | Dijagram razmještaja                 |               |              |            |             |              |               |
 | Upute za puštanje u pogon            |               |              |            |       5      |              |               |
 | Dnevnik sastajanja                   |             1  |              |            |             |              |               |
@@ -105,7 +105,7 @@
 | Izrada početne stranice              |               |              |      3      |             |              |             4|
 | Izrada baze podataka                 |               |              |            |     10        |              |               |
 | Spajanje s bazom podataka            |               |              |            |       5      |              |               |
-| Izrada aplikacije – backend/frontend |               |              |       10     |      40       |            10  |          10  |
+| Izrada aplikacije – backend/frontend |               |        25      |       10     |      40       |            10  |          10  |
 | Izrada prezentacije                  |               |              |            |             |              |               |
 
 

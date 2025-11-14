@@ -72,4 +72,35 @@
 
 > Prolazi se kroz kod kako bi završili implementaciju OAuth.
 
+# Plan rada
 
+# Tablica aktivnosti
+
+
+| Aktivnost                            | Roko Šimpraga | Matej Ruklić | Leon Mesić | Marko Dodig | Petar Vujica | Fran Šuknaic |
+|--------------------------------------|---------------|--------------|------------|-------------|--------------|---------------|
+| Upravljanje projektom                |     2          |         3     |            |        5     |              |               |
+| Opis projektnog zadatka              |            1   |              |            |             |              |               |
+| Funkcionalni zahtjevi                |             1  |              |            |             |              |               |
+| Opis pojedinih obrazaca              |             1  |              |            |             |              |               |
+| Dijagram obrazaca                    |             1  |              |            |             |              |              1 |
+| Sekvencijski dijagrami               |               |              |            |             |              |               |
+| Opis ostalih zahtjeva                |         1      |              |            |             |              |               |
+| Arhitektura i dizajn sustava         |             2  |              |            |             |              |               |
+| Baza podataka                        |               |              |            |             |              |               |
+| Dijagram razreda                     |             1  |              |            |           1  |              |               |
+| Dijagram stanja                      |               |              |            |             |              |               |
+| Dijagram aktivnosti                  |               |              |            |             |              |               |
+| Dijagram komponenti                  |               |              |            |             |              |               |
+| Korištene tehnologije i alati        |               |              |            |             |              |               |
+| Ispitivanje programskog rješenja     |               |              |            |             |              |               |
+| Dijagram razmještaja                 |               |              |            |             |              |               |
+| Upute za puštanje u pogon            |               |              |            |             |              |               |
+| Dnevnik sastajanja                   |               |              |            |             |              |               |
+| Zaključak i budući rad               |               |              |            |             |              |               |
+| Popis literature                     |               |              |            |             |              |               |
+| Izrada početne stranice              |               |              |            |             |              |               |
+| Izrada baze podataka                 |               |              |            |             |              |               |
+| Spajanje s bazom podataka            |               |              |            |             |              |               |
+| Izrada aplikacije – backend/frontend |               |              |            |             |              |               |
+| Izrada prezentacije                  |               |              |            |             |              |               |

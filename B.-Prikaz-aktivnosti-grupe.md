@@ -87,7 +87,7 @@
 | Sekvencijski dijagrami               |               |              |            |             |              |               |
 | Opis ostalih zahtjeva                |         1      |              |            |             |              |               |
 | Arhitektura i dizajn sustava         |             2  |              |            |             |              |               |
-| Baza podataka                        |               |              |            |             |              |               |
+| Baza podataka                        |             1  |              |            |             |              |               |
 | Dijagram razreda                     |             1  |              |            |           1  |              |               |
 | Dijagram stanja                      |               |              |            |             |              |               |
 | Dijagram aktivnosti                  |               |              |            |             |              |               |

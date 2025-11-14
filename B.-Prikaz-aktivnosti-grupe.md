@@ -81,12 +81,12 @@
 
 | Aktivnost                            | Roko Šimpraga | Matej Ruklić | Leon Mesić | Marko Dodig | Petar Vujica | Fran Suknaic |
 |--------------------------------------|---------------|--------------|------------|-------------|--------------|---------------|
-| Upravljanje projektom                |     2          |         3     |            |        5     |              |               |
+| Upravljanje projektom                |     2          |         3     |     1       |        5     |              |               |
 | Opis projektnog zadatka              |            1   |              |            |             |              |               |
 | Funkcionalni zahtjevi                |             1  |              |            |             |              |               |
 | Opis pojedinih obrazaca              |             1  |              |            |             |              |               |
-| Dijagram obrazaca                    |             1  |              |            |             |              |              1 |
-| Sekvencijski dijagrami               |               |              |            |             |              |               1|
+| Dijagram obrazaca                    |             1  |              |       1     |             |              |              1 |
+| Sekvencijski dijagrami               |               |              |        1    |             |              |               1|
 | Opis ostalih zahtjeva                |         1      |              |            |             |              |               |
 | Arhitektura i dizajn sustava         |             2  |              |            |             |              |               |
 | Baza podataka                        |             1  |              |            |             |              |               |
@@ -101,7 +101,7 @@
 | Dnevnik sastajanja                   |             1  |              |            |             |              |               |
 | Zaključak i budući rad               |               |              |            |             |              |               |
 | Popis literature                     |               |              |            |             |              |               |
-| Izrada početne stranice              |               |              |            |             |              |               |
+| Izrada početne stranice              |               |              |      3      |             |              |               |
 | Izrada baze podataka                 |               |              |            |             |              |               |
 | Spajanje s bazom podataka            |               |              |            |             |              |               |
 | Izrada aplikacije – backend/frontend |               |              |            |             |              |               |

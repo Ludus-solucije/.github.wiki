@@ -84,10 +84,10 @@
 |--------------------------------------|---------------|--------------|------------|-------------|--------------|---------------|
 | Upravljanje projektom                |     2          |         3     |     1       |        5     |          3    |               |
 | Opis projektnog zadatka              |            1   |              |            |             |              |               |
-| Funkcionalni zahtjevi                |             1  |              |            |             |              |               |
+| Funkcionalni zahtjevi                |             1  |              |            |        1     |              |               |
 | Opis pojedinih obrazaca              |             1  |              |            |             |              |               |
-| Dijagram obrazaca                    |             1  |              |       1     |             |              |              2 |
-| Sekvencijski dijagrami               |               |              |        1    |             |              |               1|
+| Dijagram obrazaca                    |             1  |              |       1     |       1      |              |              2 |
+| Sekvencijski dijagrami               |               |              |        1    |        1     |              |               1|
 | Opis ostalih zahtjeva                |         1      |              |            |             |              |               |
 | Arhitektura i dizajn sustava         |             2  |              |            |             |              |               |
 | Baza podataka                        |             1  |              |            |             |            1  |               |
@@ -95,17 +95,17 @@
 | Dijagram stanja                      |               |              |            |             |              |               |
 | Dijagram aktivnosti                  |               |              |            |             |              |               |
 | Dijagram komponenti                  |               |              |            |             |              |               |
-| Korištene tehnologije i alati        |               |              |            |             |              |               |
-| Ispitivanje programskog rješenja     |               |              |            |             |              |               |
+| Korištene tehnologije i alati        |               |              |            |        2     |              |               |
+| Ispitivanje programskog rješenja     |               |              |            |        5     |              |               |
 | Dijagram razmještaja                 |               |              |            |             |              |               |
-| Upute za puštanje u pogon            |               |              |            |             |              |               |
+| Upute za puštanje u pogon            |               |              |            |       5      |              |               |
 | Dnevnik sastajanja                   |             1  |              |            |             |              |               |
-| Zaključak i budući rad               |               |              |            |             |              |               |
+| Zaključak i budući rad               |               |              |            |        5     |              |               |
 | Popis literature                     |               |              |            |             |              |               |
 | Izrada početne stranice              |               |              |      3      |             |              |             4|
-| Izrada baze podataka                 |               |              |            |             |              |               |
-| Spajanje s bazom podataka            |               |              |            |             |              |               |
-| Izrada aplikacije – backend/frontend |               |              |       10     |             |            10  |               |
+| Izrada baze podataka                 |               |              |            |     10        |              |               |
+| Spajanje s bazom podataka            |               |              |            |       5      |              |               |
+| Izrada aplikacije – backend/frontend |               |              |       10     |      40       |            10  |               |
 | Izrada prezentacije                  |               |              |            |             |              |               |
 
 

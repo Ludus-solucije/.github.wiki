@@ -74,6 +74,8 @@
 
 # Plan rada
 
+
+
 # Tablica aktivnosti
 
 
@@ -96,7 +98,7 @@
 | Ispitivanje programskog rješenja     |               |              |            |             |              |               |
 | Dijagram razmještaja                 |               |              |            |             |              |               |
 | Upute za puštanje u pogon            |               |              |            |             |              |               |
-| Dnevnik sastajanja                   |               |              |            |             |              |               |
+| Dnevnik sastajanja                   |             1  |              |            |             |              |               |
 | Zaključak i budući rad               |               |              |            |             |              |               |
 | Popis literature                     |               |              |            |             |              |               |
 | Izrada početne stranice              |               |              |            |             |              |               |
@@ -104,3 +106,8 @@
 | Spajanje s bazom podataka            |               |              |            |             |              |               |
 | Izrada aplikacije – backend/frontend |               |              |            |             |              |               |
 | Izrada prezentacije                  |               |              |            |             |              |               |
+
+
+# Dijagram pregleda promjena
+
+# Ključni izazovi i rješenja

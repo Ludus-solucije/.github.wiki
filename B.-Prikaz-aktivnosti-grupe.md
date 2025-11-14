@@ -74,6 +74,7 @@
 
 # Plan rada
 
+<img width="1410"  alt="Online Gantt 20251114" src="https://github.com/user-attachments/assets/a27e3a08-f2bc-45f9-a9d7-ca14954364e2" />
 
 
 # Tablica aktivnosti

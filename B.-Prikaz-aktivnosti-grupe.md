@@ -105,7 +105,7 @@
 | Izrada početne stranice              |               |              |      3      |             |              |             4|
 | Izrada baze podataka                 |               |              |            |     10        |              |               |
 | Spajanje s bazom podataka            |               |              |            |       5      |              |               |
-| Izrada aplikacije – backend/frontend |               |              |       10     |      40       |            10  |               |
+| Izrada aplikacije – backend/frontend |               |              |       10     |      40       |            10  |          10  |
 | Izrada prezentacije                  |               |              |            |             |              |               |
 
 

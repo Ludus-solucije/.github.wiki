@@ -85,7 +85,7 @@
 | Opis projektnog zadatka              |            1   |              |            |             |              |               |
 | Funkcionalni zahtjevi                |             1  |              |            |             |              |               |
 | Opis pojedinih obrazaca              |             1  |              |            |             |              |               |
-| Dijagram obrazaca                    |             1  |              |       1     |             |              |              1 |
+| Dijagram obrazaca                    |             1  |              |       1     |             |              |              2 |
 | Sekvencijski dijagrami               |               |              |        1    |             |              |               1|
 | Opis ostalih zahtjeva                |         1      |              |            |             |              |               |
 | Arhitektura i dizajn sustava         |             2  |              |            |             |              |               |
@@ -101,7 +101,7 @@
 | Dnevnik sastajanja                   |             1  |              |            |             |              |               |
 | Zaključak i budući rad               |               |              |            |             |              |               |
 | Popis literature                     |               |              |            |             |              |               |
-| Izrada početne stranice              |               |              |      3      |             |              |               |
+| Izrada početne stranice              |               |              |      3      |             |              |             4|
 | Izrada baze podataka                 |               |              |            |             |              |               |
 | Spajanje s bazom podataka            |               |              |            |             |              |               |
 | Izrada aplikacije – backend/frontend |               |              |            |             |              |               |

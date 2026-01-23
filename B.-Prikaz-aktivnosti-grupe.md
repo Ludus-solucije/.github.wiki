@@ -72,6 +72,38 @@
 
 > Prolazi se kroz kod kako bi završili implementaciju OAuth.
 
+10. sastanak
+
+* Datum: 20.12.2025.
+* Prisustvovali: Marko Dodig, Matej Ruklić, Roko Šimpraga, Petar Vujica, Leon Mesić, Fran Suknaić
+* Tema sastanka:
+
+> Dogovor o rokovima za isporuku featurea.
+
+11. sastanak
+
+* Datum: 30.12.2025.
+* Prisustvovali: Marko Dodig, Matej Ruklić, Roko Šimpraga, Petar Vujica, Leon Mesić, Fran Suknaić
+* Tema sastanka:
+
+> Rasprava o stanju razvoja novih featurea.
+
+12. sastanak
+
+* Datum: 7.1.2025.
+* Prisustvovali: Marko Dodig, Matej Ruklić, Roko Šimpraga, Petar Vujica, Leon Mesić, Fran Suknaić
+* Tema sastanka:
+
+> Rasprava o stanju razvoja novih featurea.
+
+13. sastanak
+
+* Datum: 22.1.2025.
+* Prisustvovali: Marko Dodig, Matej Ruklić, Roko Šimpraga, Petar Vujica, Leon Mesić, Fran Suknaić
+* Tema sastanka:
+
+> Finalno sređivanje aplikacije.
+
 # Plan rada
 
 <img width="1410"  alt="Online Gantt 20251114" src="https://github.com/user-attachments/assets/a27e3a08-f2bc-45f9-a9d7-ca14954364e2" />

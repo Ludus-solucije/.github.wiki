@@ -147,8 +147,9 @@
 
 # Dijagram pregleda promjena
 
-<img width="594" height="549" alt="Screenshot 2025-11-14 at 23 43 01" src="https://github.com/user-attachments/assets/4cbd6940-bc2c-4f35-8b31-9f33df4121a1" />
-<img width="491" height="582" alt="Screenshot 2025-11-14 at 23 43 31" src="https://github.com/user-attachments/assets/ef786ab1-f14a-4603-ad37-b36b7d9a9406" />
+<img width="780" height="715" alt="image" src="https://github.com/user-attachments/assets/76f1a14d-86e4-4152-b3fb-c8980e4afe64" />
+<img width="599" height="854" alt="image" src="https://github.com/user-attachments/assets/af80dda9-c945-4ffa-aa43-d3c518a1411a" />
+
 
 
 

@@ -82,7 +82,7 @@
 
 | Aktivnost                            | Roko Šimpraga | Matej Ruklić | Leon Mesić | Marko Dodig | Petar Vujica | Fran Suknaic |
 |--------------------------------------|---------------|--------------|------------|-------------|--------------|---------------|
-| Upravljanje projektom                |     4          |         3     |     1       |        5     |          3    |               |
+| Upravljanje projektom                |     4          |        4     |     1       |        5     |          3    |               |
 | Opis projektnog zadatka              |            1   |              |            |             |              |               |
 | Funkcionalni zahtjevi                |             1  |              |            |        1     |              |               |
 | Opis pojedinih obrazaca              |             1  |              |            |             |              |               |
@@ -96,7 +96,7 @@
 | Dijagram aktivnosti                  |             2  |              |            |             |              |               |
 | Dijagram komponenti                  |             2  |              |            |             |              |               |
 | Korištene tehnologije i alati        |             2  |        2      |            |        2     |              |               |
-| Ispitivanje programskog rješenja     |             2  |        2      |            |        5     |              |               |
+| Ispitivanje programskog rješenja     |             2  |        5      |            |        5     |              |               |
 | Dijagram razmještaja                 |             2  |              |            |             |              |               |
 | Upute za puštanje u pogon            |             2  |              |            |       5      |              |               |
 | Dnevnik sastajanja                   |             1  |              |            |             |              |               |
@@ -105,7 +105,7 @@
 | Izrada početne stranice              |               |              |      3      |             |              |             4|
 | Izrada baze podataka                 |               |              |            |     10        |              |               |
 | Spajanje s bazom podataka            |               |              |            |       5      |              |               |
-| Izrada aplikacije – backend/frontend |               |        25      |       10     |      40       |            10  |          10  |
+| Izrada aplikacije – backend/frontend |               |     100      |       10     |      40       |            10  |          10  |
 | Izrada prezentacije                  |               |              |            |             |              |               |
 
 # Dijagram pregleda promjena

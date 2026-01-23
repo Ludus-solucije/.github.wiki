@@ -82,7 +82,7 @@
 
 | Aktivnost                            | Roko Šimpraga | Matej Ruklić | Leon Mesić | Marko Dodig | Petar Vujica | Fran Suknaic |
 |--------------------------------------|---------------|--------------|------------|-------------|--------------|---------------|
-| Upravljanje projektom                |     2          |         3     |     1       |        5     |          3    |               |
+| Upravljanje projektom                |     4          |         3     |     1       |        5     |          3    |               |
 | Opis projektnog zadatka              |            1   |              |            |             |              |               |
 | Funkcionalni zahtjevi                |             1  |              |            |        1     |              |               |
 | Opis pojedinih obrazaca              |             1  |              |            |             |              |               |
@@ -92,15 +92,15 @@
 | Arhitektura i dizajn sustava         |             2  |              |            |             |              |               |
 | Baza podataka                        |             1  |              |            |             |            1  |               |
 | Dijagram razreda                     |             1  |              |            |           1  |              |               |
-| Dijagram stanja                      |               |              |            |             |              |               |
-| Dijagram aktivnosti                  |               |              |            |             |              |               |
-| Dijagram komponenti                  |               |              |            |             |              |               |
-| Korištene tehnologije i alati        |               |        2      |            |        2     |              |               |
-| Ispitivanje programskog rješenja     |               |        2      |            |        5     |              |               |
-| Dijagram razmještaja                 |               |              |            |             |              |               |
-| Upute za puštanje u pogon            |               |              |            |       5      |              |               |
+| Dijagram stanja                      |            2   |              |            |             |              |               |
+| Dijagram aktivnosti                  |             2  |              |            |             |              |               |
+| Dijagram komponenti                  |             2  |              |            |             |              |               |
+| Korištene tehnologije i alati        |             2  |        2      |            |        2     |              |               |
+| Ispitivanje programskog rješenja     |             2  |        2      |            |        5     |              |               |
+| Dijagram razmještaja                 |             2  |              |            |             |              |               |
+| Upute za puštanje u pogon            |             2  |              |            |       5      |              |               |
 | Dnevnik sastajanja                   |             1  |              |            |             |              |               |
-| Zaključak i budući rad               |               |              |            |        5     |              |               |
+| Zaključak i budući rad               |             1  |              |            |        5     |              |               |
 | Popis literature                     |               |              |            |             |              |               |
 | Izrada početne stranice              |               |              |      3      |             |              |             4|
 | Izrada baze podataka                 |               |              |            |     10        |              |               |
